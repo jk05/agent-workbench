@@ -17,6 +17,13 @@ letting it grow.
 
 - Review this conversation: user corrections, skipped or repeated steps, a
   wrong or missing skill, needless questions, needless stops, or cheating.
+- Check relevant sessions from the last 30 days and their associated branches,
+  PRs and commits when available. Compare corrective iterations with reviews
+  and session evidence to identify checks that could have caught issues earlier;
+  distinguish fixes from new requirements. Keep project details private and
+  report inaccessible or missing history.
+- Use available session history, shared Git history and remote PRs; do not
+  require old worktrees to exist. Report missing evidence.
 - Read `~/.agent-workbench/retros.md` if it exists, and note repeats.
 - If the project is known, check relevant notes in
   `~/.agent-workbench/projects/<repo-name>/` when present. Consider them as
