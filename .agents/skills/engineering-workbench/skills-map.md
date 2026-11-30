@@ -47,6 +47,8 @@ skill from [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
   template, plan, acceptance criteria, and diff or commit range. This fulfills
   that review step; it is not a second review. Use `receiving-code-review` to
   assess the findings.
+- **Design-led UI:** for substantial changes, also follow the independent
+  visual verification guidance in [capabilities.md](capabilities.md).
 
 ## Install notes
 

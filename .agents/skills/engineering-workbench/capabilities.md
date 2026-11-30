@@ -54,5 +54,11 @@ never every role "just in case":
   and command output, not narratives. Verify claims you have not seen output for.
 - Run the independent review required by the workbench for each slice.
   Additional reviews are risk-based; avoid duplicating a completed review.
+- For substantial design-led UI, independently compare the rendered result
+  and interactions with the latest approved design at the requested viewports,
+  variants and states. Check typography, copy, colours, spacing and assets;
+  cite design and rendered evidence, then recheck affected states after fixes.
+  Use an independent reviewer with design and browser access or a fresh session;
+  if unavailable, report the gap instead of claiming visual sign-off.
 - Launch parallel agents only when delegation is approved. Treat unknown
   quota as unknown.
