@@ -119,6 +119,8 @@ Scan for these patterns — each one is a concrete signal, not a vague smell:
 | Nested ternaries | Requires mental stack to parse | Replace with if/else chains, switch, or lookup objects |
 | Boolean parameter flags | `doThing(true, false, true)` | Replace with options objects or separate functions |
 | Repeated conditionals | Same `if` check in multiple places | Extract to a well-named predicate function |
+| Mirrored data | State, watchers or components copy an existing value | Consider deriving it at its owning boundary when behavior is unchanged |
+| Misplaced decisions | Rendering code decides whether it should render | Check whether validation belongs at the deciding boundary, preserving error behavior |
 
 **Naming and readability:**
 
